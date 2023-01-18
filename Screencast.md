@@ -1,0 +1,1 @@
+Let's make new video explaining how to use Proxeus. On this page we can write the script for a screencast.
